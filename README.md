@@ -1,1 +1,0 @@
-Hersey yolunda
